@@ -1554,13 +1554,16 @@ var slideFlavors = {
             precip: false,
             order: [
                 {function:"currentConditions",slideDelay:8000},
+                {function:"nearbyCities",slides:2,slideDelay:6000},
                 {function:"mapCurrent",slideDelay:8000},
                 {function:"radarDoppler",slideDelay:8000},
                 {function:"almanac",slideDelay:8000},
                 {function:"airQuality",slideDelay:8000},
                 {function:"outdoorActivity",slideDelay:8000},
                 {function:"daypartForecast",slideDelay:8000},
-                {function:"weekAhead",slideDelay:8000},
+                {function:"mapForecast",slides:2,slideDelay:7000},
+                {function:"localForecast",slides:4,slideDelay:7500},
+                {function:"weekAhead",slideDelay:68000},
             ]
         },
         {
@@ -1570,12 +1573,15 @@ var slideFlavors = {
             order: [
                 {function:"bulletin",slideDelay:8000},
                 {function:"currentConditions",slideDelay:8000},
+                {function:"nearbyCities",slides:2,slideDelay:6000},
                 {function:"mapCurrent",slideDelay:8000},
                 {function:"radarDoppler",slideDelay:8000},
                 {function:"almanac",slideDelay:8000},
                 {function:"airQuality",slideDelay:8000},
                 {function:"daypartForecast",slideDelay:8000},
-                {function:"weekAhead",slideDelay:8000},
+                {function:"mapForecast",slides:2,slideDelay:7000},
+                {function:"localForecast",slides:4,slideDelay:7500},
+                {function:"weekAhead",slideDelay:68000},
             ]
         },
         {
@@ -1584,14 +1590,15 @@ var slideFlavors = {
             precip: true,
             order: [
                 {function:"currentConditions",slideDelay:8000},
-                {function:"mapCurrent",slideDelay:8000},
+                {function:"nearbyCities",slides:2,slideDelay:6000},
                 {function:"radarDoppler",slideDelay:8000},
                 {function:"localDoppler",slideDelay:12000},
                 {function:"almanac",slideDelay:8000},
                 {function:"airQuality",slideDelay:8000},
-                {function:"outdoorActivity",slideDelay:8000},
                 {function:"daypartForecast",slideDelay:8000},
-                {function:"weekAhead",slideDelay:8000},
+                {function:"mapForecast",slides:2,slideDelay:8000},
+                {function:"localForecast",slides:4,slideDelay:8000},
+                {function:"weekAhead",slideDelay:68000},
             ]
         },
         {
@@ -1601,13 +1608,15 @@ var slideFlavors = {
             order: [
                 {function:"bulletin",slideDelay:8000},
                 {function:"currentConditions",slideDelay:8000},
-                {function:"mapCurrent",slideDelay:8000},
+                {function:"nearbyCities",slides:2,slideDelay:6000},
                 {function:"radarDoppler",slideDelay:8000},
                 {function:"localDoppler",slideDelay:12000},
                 {function:"almanac",slideDelay:8000},
                 {function:"airQuality",slideDelay:8000},
                 {function:"daypartForecast",slideDelay:8000},
-                {function:"weekAhead",slideDelay:8000},
+                {function:"mapForecast",slides:1,slideDelay:8000},
+                {function:"localForecast",slides:4,slideDelay:8000},
+                {function:"weekAhead",slideDelay:68000},
             ]
         }
         //more to come
